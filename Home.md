@@ -16,7 +16,7 @@
    * [Датчики линии](https://github.com/danilchican/trackPlatform/wiki/Датчики-линии)
    * [Датчики траектории](https://github.com/danilchican/trackPlatform/wiki/Датчики-траектории)
    * [Система позиционирования камеры](https://github.com/danilchican/trackPlatform/wiki/Система-позиционирования-камеры)
-   * [Система ориентации робота (v2)](https://github.com/danilchican/trackPlatform/wiki/Система-ориентации-робота)
+   * [Система ориентации робота (v2)](https://github.com/danilchican/trackPlatform/wiki/Система-ориентации-робота-(v2))
 1. [Программные модули](https://github.com/danilchican/trackPlatform/wiki/Программные-модули)
 1. [Команды, поддерживаемые роботом](https://github.com/danilchican/trackPlatform/wiki/Команды)
 1. [Ссылки](https://github.com/danilchican/trackPlatform/wiki/Ссылки)
