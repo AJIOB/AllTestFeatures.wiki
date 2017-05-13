@@ -2,3 +2,4 @@
 1. [Описание основных компонентов платформы](https://github.com/danilchican/trackPlatform/wiki/Описание-основных-компонентов-платформы)
 1. [Программные модули](https://github.com/danilchican/trackPlatform/wiki/Программные-модули)
 1. [Команды](https://github.com/danilchican/trackPlatform/wiki/Команды)
+1. [Ссылки](https://github.com/danilchican/trackPlatform/wiki/Ссылки)
