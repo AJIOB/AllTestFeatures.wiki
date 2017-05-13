@@ -18,3 +18,4 @@
    * [Система позиционирования камеры](https://github.com/danilchican/trackPlatform/wiki/Система-позиционирования-камеры)
    * [Система ориентации робота](https://github.com/danilchican/trackPlatform/wiki/Система-ориентации-робота)
 1. [Программные модули](https://github.com/danilchican/trackPlatform/wiki/Программные-модули)
+1. [Команды, поддерживаемые роботом](https://github.com/danilchican/trackPlatform/wiki/Команды)
