@@ -19,5 +19,6 @@
    * [Система ориентации робота (v2)](https://github.com/danilchican/trackPlatform/wiki/Система-ориентации-робота-(v2))
 1. [Программные модули](https://github.com/danilchican/trackPlatform/wiki/Программные-модули)
 1. [Команды, поддерживаемые роботом](https://github.com/danilchican/trackPlatform/wiki/Команды)
+1. [Задачи на реализацию в следующей версии (v2)](https://github.com/danilchican/trackPlatform/wiki/Задачи-v2)
 1. [Ссылки](https://github.com/danilchican/trackPlatform/wiki/Ссылки)
 1. [API](https://github.com/danilchican/trackPlatform/wiki/Api)
